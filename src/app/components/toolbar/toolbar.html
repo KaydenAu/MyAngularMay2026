@@ -1,0 +1,7 @@
+<mat-toolbar>
+    <div class="title">Menu</div>
+    <span class="spacer"></span>
+    @for(ToolBarItem of ToolBarItemsList; track $index){
+        <a (click)="navigatePage(ToolBarItem)" mat-button class="icon"> {{ToolBarItem.title}} </a>
+    }
+</mat-toolbar>
